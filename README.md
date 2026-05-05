@@ -128,3 +128,7 @@ If you find our work or the provided datasets useful, please consider citing:
       url={https://arxiv.org/abs/2510.17270}, 
 }
 ```
+
+
+## 🔧 System Upgrade
+This repo has been upgraded to structured pipeline v1.0.0

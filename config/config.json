@@ -1,0 +1,6 @@
+{
+  "project": "felan-enhanced",
+  "arxiv_query": "federated learning",
+  "mode": "auto",
+  "log_level": "info"
+}
